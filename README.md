@@ -23,7 +23,7 @@ library-inventory-python/
 │── data/
 
 ## Author
-**Rakshit**  
+**Rakshi kambojt**  
 Roll No: 2501060039 
 Course: Python  
 Session: 2025–26
